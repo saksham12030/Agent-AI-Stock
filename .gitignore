@@ -1,0 +1,28 @@
+# Virtual environments
+env/
+venv/
+*.venv/
+
+# Python cache and compiled files
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# IDE/editor settings
+.vscode/
+.idea/
+*.iml
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# Observability or local monitoring outputs
+observability/
